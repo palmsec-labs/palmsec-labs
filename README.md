@@ -16,7 +16,6 @@ Currently exploring:
 ## Links
 
 - Shop, Sabal King of Texas: https://sabalkingoftexas.com
-- Etsy Shop: https://sabalkingoftexas.Etsy.com
 - The Palmcast Playlist: https://www.youtube.com/playlist?list=PLLz_3lBz8u8WOrc1Mr2nPGr0j2YgMxKSC
 - YouTube Channel: https://www.youtube.com/@sabalkingoftexas
 - Spotify: https://open.spotify.com/show/24r2pEjxVw6UzT0NT77Jsx
