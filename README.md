@@ -12,3 +12,18 @@ Currently exploring:
 - Agentic detection engineering
 - Local models for coding and summarization
 - Guardrails, audit trails, and earning autonomy in production systems
+
+## Links
+
+- Shop, Sabal King of Texas: https://sabalkingoftexas.com
+- Etsy Shop: https://sabalkingoftexas.Etsy.com
+- The Palmcast Playlist: https://www.youtube.com/playlist?list=PLLz_3lBz8u8WOrc1Mr2nPGr0j2YgMxKSC
+- YouTube Channel: https://www.youtube.com/@sabalkingoftexas
+- Spotify: https://open.spotify.com/show/24r2pEjxVw6UzT0NT77Jsx
+- Apple Podcasts: https://podcasts.apple.com/us/podcast/the-palmcast/id6833014158
+- Facebook: https://www.facebook.com/sabalking.texas
+- The Palmcast Facebook Group: https://www.facebook.com/groups/1424870032638523
+- Instagram: https://www.instagram.com/sabalking.texas
+- X: https://x.com/SabalKingOfTX
+- PalmTalk, The Palmcast Thread: https://palmtalk.org/topic/94745-the-palmcast-podcast-weekly-episodes-palm-talk/
+- Email: sabalking.texas@gmail.com
