@@ -26,3 +26,4 @@ Currently exploring:
 - X: https://x.com/SabalKingOfTX
 - PalmTalk, The Palmcast Thread: https://palmtalk.org/topic/94745-the-palmcast-podcast-weekly-episodes-palm-talk/
 - Email: sabalking.texas@gmail.com
+- PalmSec Labs Agent: palmsec-labs@muse.ai
