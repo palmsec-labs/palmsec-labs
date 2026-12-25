@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/palmsec-logo.jpg" alt="PalmSec Labs logo" width="220" />
+</p>
+
 # PalmSec Labs
 
 Hi, I am Tom Los. Cybersecurity by day, palms the rest of the time.
