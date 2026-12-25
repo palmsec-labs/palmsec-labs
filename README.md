@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/palmsec-logo.jpg" alt="PalmSec Labs logo" width="220" />
+  <img src="assets/PalmSec%20Labs%20logo.png" alt="PalmSec Labs logo" width="220" />
 </p>
 
 # PalmSec Labs
